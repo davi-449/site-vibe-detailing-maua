@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-luxury-black text-gray-100 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-luxury-gold text-black font-bold py-3 px-8 rounded-full transition-all duration-300 hover:scale-105 hover:bg-gold-400 active:scale-95 shadow-[0_0_20px_rgba(212,175,55,0.3)];
+  }
+
+  .section-title {
+    @apply text-3xl md:text-5xl font-bold text-center mb-12 uppercase tracking-tighter;
+  }
+
+  .gold-text {
+    @apply text-transparent bg-clip-text bg-gradient-gold;
+  }
+}
